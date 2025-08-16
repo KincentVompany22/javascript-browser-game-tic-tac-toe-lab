@@ -1,0 +1,25 @@
+body {
+  background-color: gainsboro;
+  font-family: system-ui, sans-serif; /* Use a system font, if none are available use an available sans-sarif */
+  margin: 0;
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 325px;
+}
+
+.sqr {
+  width: 30%;
+  aspect-ratio: 1/1;
+  border: 3px solid black;
+  font-size: 64px;
+  text-align: center;
+}
+
+.resetbutton {
+  color: red;
+  background-color: lightblue;
+  margin: 0 0 0 130px;
+}
